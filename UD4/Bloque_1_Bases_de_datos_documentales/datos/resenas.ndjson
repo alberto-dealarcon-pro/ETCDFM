@@ -1,0 +1,425 @@
+{"id_resena": 1, "id_producto": 27, "id_cliente": 73, "puntuacion": 4, "comentario": "Lo volvería a comprar", "fecha": "2024-02-03", "votos_utiles": 3}
+{"id_resena": 2, "id_producto": 30, "id_cliente": 17, "puntuacion": 4, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2025-04-12", "votos_utiles": 15}
+{"id_resena": 3, "id_producto": 37, "id_cliente": 2, "puntuacion": 5, "comentario": "Llegó antes de lo previsto", "fecha": "2025-08-26", "votos_utiles": 0, "fotos": ["resena_3_1.jpg"]}
+{"id_resena": 4, "id_producto": 30, "id_cliente": 93, "puntuacion": 4, "comentario": "Lo volvería a comprar", "fecha": "2024-03-27", "votos_utiles": 16}
+{"id_resena": 5, "id_cliente": 80, "puntuacion": 5, "comentario": "Cumple lo que promete", "fecha": "2024-03-18", "votos_utiles": 11}
+{"id_resena": 6, "id_producto": 8, "id_cliente": 44, "puntuacion": 5, "comentario": "Llegó antes de lo previsto", "fecha": "2025-02-16", "votos_utiles": 27}
+{"id_resena": 7, "id_producto": 24, "id_cliente": 60, "puntuacion": 5, "comentario": "Cumple lo que promete", "fecha": "2025-01-10", "votos_utiles": 11}
+{"id_resena": 8, "id_producto": 21, "id_cliente": 29, "puntuacion": 5, "comentario": "Lo volvería a comprar", "fecha": "2025-12-27", "votos_utiles": 1}
+{"id_resena": 9, "id_producto": 15, "id_cliente": 49, "puntuacion": 4, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2024-04-03", "votos_utiles": 29}
+{"id_resena": 10, "id_producto": 21, "id_cliente": 8, "puntuacion": 1, "comentario": "Tuve que devolverlo", "fecha": "2024-05-20", "votos_utiles": 22, "fotos": ["resena_10_1.jpg"]}
+{"id_resena": 11, "id_producto": 14, "id_cliente": 98, "puntuacion": 2, "comentario": "No se parece a la foto", "fecha": "2025-05-22", "votos_utiles": 17, "fotos": ["resena_11_1.jpg", "resena_11_2.jpg", "resena_11_3.jpg"]}
+{"id_resena": 12, "id_producto": 35, "id_cliente": 42, "puntuacion": 4, "comentario": "Cumple lo que promete", "fecha": "2025-01-26", "votos_utiles": 10}
+{"id_resena": 13, "id_producto": 41, "id_cliente": 79, "puntuacion": 3, "comentario": "Hace su función, pero esperaba algo mejor", "fecha": "2025-12-08", "votos_utiles": 18}
+{"id_resena": 14, "id_producto": 31, "id_cliente": 14, "puntuacion": 4, "comentario": "Muy buena relación calidad-precio", "fecha": "2025-05-04", "votos_utiles": 27}
+{"id_resena": 15, "id_producto": 20, "id_cliente": 63, "puntuacion": 5, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2025-03-19", "votos_utiles": 16, "fotos": ["resena_15_1.jpg"]}
+{"id_resena": 16, "id_producto": 37, "id_cliente": 79, "puntuacion": 4, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2025-11-06", "votos_utiles": 0}
+{"id_resena": 17, "id_producto": 27, "id_cliente": 9, "puntuacion": 4, "comentario": "Lo volvería a comprar", "fecha": "2025-01-22", "votos_utiles": 3}
+{"id_resena": 18, "id_producto": 36, "id_cliente": 50, "puntuacion": 3, "comentario": "Las instrucciones son poco claras", "fecha": "2024-08-05", "votos_utiles": 0, "fotos": ["resena_18_1.jpg", "resena_18_2.jpg"]}
+{"id_resena": 19, "id_producto": 26, "id_cliente": 32, "puntuacion": 5, "comentario": "Lo volvería a comprar", "fecha": "2025-05-10", "votos_utiles": 19}
+{"id_resena": 20, "id_producto": 38, "id_cliente": 10, "puntuacion": 4, "comentario": "Cumple lo que promete", "fecha": "2025-05-19", "votos_utiles": 22}
+{"id_resena": 21, "id_producto": 27, "id_cliente": 71, "puntuacion": 4, "comentario": "Lo volvería a comprar", "fecha": "2025-08-16", "votos_utiles": 0}
+{"id_resena": 22, "id_producto": 37, "id_cliente": 35, "puntuacion": 3, "comentario": "Bien, aunque el embalaje venía dañado", "fecha": "2024-12-03", "votos_utiles": 0}
+{"id_resena": 23, "id_producto": 40, "id_cliente": 87, "puntuacion": 3, "comentario": "Hace su función, pero esperaba algo mejor", "fecha": "2025-07-28", "votos_utiles": 0}
+{"id_resena": 24, "id_producto": 6, "id_cliente": 14, "puntuacion": 4, "comentario": "Cumple lo que promete", "fecha": "2025-03-10", "votos_utiles": 6}
+{"id_resena": 25, "id_producto": 8, "id_cliente": 92, "puntuacion": 4, "comentario": "Lo volvería a comprar", "fecha": "2025-09-01", "votos_utiles": 0}
+{"id_resena": 26, "id_producto": 28, "id_cliente": 78, "puntuacion": 5, "comentario": "Llegó antes de lo previsto", "fecha": "2025-06-21", "votos_utiles": 5}
+{"id_resena": 27, "id_producto": 19, "id_cliente": 46, "puntuacion": 5, "comentario": "Lo volvería a comprar", "fecha": "2024-05-23", "votos_utiles": 6}
+{"id_resena": 28, "id_producto": 36, "id_cliente": 53, "puntuacion": 2, "comentario": "Muy caro para lo que ofrece", "fecha": "2024-09-08", "votos_utiles": 17}
+{"id_resena": 29, "id_producto": 3, "id_cliente": 56, "puntuacion": 1, "comentario": "No se parece a la foto", "fecha": "2025-01-16", "votos_utiles": 18, "fotos": ["resena_29_1.jpg"], "compra_verificada": false}
+{"id_resena": 30, "id_producto": 26, "id_cliente": 86, "puntuacion": 5, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2024-05-22", "votos_utiles": 20}
+{"id_resena": 31, "id_producto": 22, "id_cliente": 54, "puntuacion": 5, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2025-10-01", "votos_utiles": 5, "compra_verificada": false}
+{"id_resena": 32, "id_producto": 14, "id_cliente": 87, "puntuacion": 3, "comentario": "Hace su función, pero esperaba algo mejor", "fecha": "2025-05-02", "votos_utiles": 9}
+{"id_resena": 33, "id_producto": 28, "id_cliente": 23, "puntuacion": 3, "comentario": "Hace su función, pero esperaba algo mejor", "fecha": "2025-08-06", "votos_utiles": 28}
+{"id_resena": 34, "id_producto": 20, "id_cliente": 46, "puntuacion": 3, "comentario": "Las instrucciones son poco claras", "fecha": "2024-11-30", "votos_utiles": 18, "compra_verificada": false}
+{"id_resena": 35, "id_producto": 20, "id_cliente": 33, "puntuacion": 3, "comentario": "Las instrucciones son poco claras", "fecha": "2025-02-06", "votos_utiles": 0}
+{"id_resena": 36, "id_producto": 23, "id_cliente": 94, "puntuacion": 2, "comentario": "Dejó de funcionar a las dos semanas", "fecha": "2025-10-17", "votos_utiles": 0}
+{"id_resena": 37, "id_producto": 34, "id_cliente": 21, "puntuacion": 4, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2024-03-15", "votos_utiles": 0}
+{"id_resena": 38, "id_producto": 27, "id_cliente": 2, "puntuacion": 5, "comentario": "Cumple lo que promete", "fecha": "2024-06-16", "votos_utiles": 3}
+{"id_resena": 39, "id_producto": 14, "id_cliente": 65, "puntuacion": 4, "comentario": "Lo volvería a comprar", "fecha": "2024-11-25", "votos_utiles": 25}
+{"id_resena": 40, "id_producto": 31, "id_cliente": 39, "puntuacion": 3, "comentario": "Hace su función, pero esperaba algo mejor", "fecha": "2025-04-03", "votos_utiles": 16, "compra_verificada": false}
+{"id_resena": 41, "id_producto": 30, "id_cliente": 24, "puntuacion": 3, "comentario": "Correcto, sin más", "fecha": "2024-09-11", "votos_utiles": 17}
+{"id_resena": 42, "id_producto": 7, "id_cliente": 48, "puntuacion": "4", "comentario": "Muy buena relación calidad-precio", "fecha": "2025-06-22", "votos_utiles": 17}
+{"id_resena": 43, "id_producto": 24, "id_cliente": 14, "puntuacion": 3, "comentario": "Bien, aunque el embalaje venía dañado", "fecha": "2025-04-21", "votos_utiles": 0}
+{"id_resena": 44, "id_producto": 6, "id_cliente": 53, "puntuacion": 3, "comentario": "Hace su función, pero esperaba algo mejor", "fecha": "2025-05-31", "votos_utiles": 16}
+{"id_resena": 45, "id_producto": 38, "id_cliente": 73, "puntuacion": 4, "comentario": "Cumple lo que promete", "fecha": "2025-11-01", "votos_utiles": 18}
+{"id_resena": 46, "id_producto": 32, "id_cliente": 42, "puntuacion": 5, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2024-11-16", "votos_utiles": 18}
+{"id_resena": 47, "id_producto": 14, "id_cliente": 58, "puntuacion": 5, "comentario": "Lo volvería a comprar", "fecha": "2025-07-19", "votos_utiles": 11, "fotos": ["resena_47_1.jpg", "resena_47_2.jpg", "resena_47_3.jpg"]}
+{"id_resena": 48, "id_producto": 5, "id_cliente": 82, "puntuacion": 4, "comentario": "Llegó antes de lo previsto", "fecha": "2025-05-30", "votos_utiles": 0}
+{"id_resena": 49, "id_producto": 16, "id_cliente": 11, "puntuacion": 5, "comentario": "Cumple lo que promete", "fecha": "2024-01-11", "votos_utiles": 0}
+{"id_resena": 50, "id_producto": 26, "id_cliente": 30, "puntuacion": 3, "comentario": "Hace su función, pero esperaba algo mejor", "fecha": "2025-07-31", "votos_utiles": 7, "fotos": ["resena_50_1.jpg"]}
+{"id_resena": 51, "id_producto": 3, "id_cliente": 44, "puntuacion": 4, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2025-08-17", "votos_utiles": 22}
+{"id_resena": 52, "id_producto": 32, "id_cliente": 40, "puntuacion": 4, "comentario": "Lo volvería a comprar", "fecha": "2024-03-22", "votos_utiles": 9}
+{"id_resena": 53, "id_producto": 15, "id_cliente": 90, "puntuacion": 5, "comentario": "Muy buena relación calidad-precio", "fecha": "2025-06-24", "votos_utiles": 23}
+{"id_resena": 54, "id_producto": 14, "id_cliente": 97, "puntuacion": 5, "comentario": "Llegó antes de lo previsto", "fecha": "2025-01-01", "votos_utiles": 3}
+{"id_resena": 55, "id_producto": 25, "id_cliente": 65, "puntuacion": 5, "comentario": "Llegó antes de lo previsto", "fecha": "2024-07-27", "votos_utiles": 0}
+{"id_resena": 56, "id_producto": 31, "id_cliente": 85, "puntuacion": 4, "comentario": "Muy buena relación calidad-precio", "fecha": "2025-09-28", "votos_utiles": 26}
+{"id_resena": 57, "id_producto": 20, "id_cliente": 75, "puntuacion": 4, "comentario": "Muy buena relación calidad-precio", "fecha": "2024-03-21", "votos_utiles": 20}
+{"id_resena": 58, "id_producto": 13, "id_cliente": 81, "puntuacion": 4, "comentario": "Muy buena relación calidad-precio", "fecha": "2025-10-29", "votos_utiles": 12}
+{"id_resena": 59, "id_producto": 8, "id_cliente": 48, "puntuacion": 4, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2025-08-12", "votos_utiles": 0}
+{"id_resena": 60, "id_producto": 18, "id_cliente": 84, "puntuacion": 2, "comentario": "Tuve que devolverlo", "fecha": "2024-01-29", "votos_utiles": 5}
+{"id_resena": 61, "id_producto": 37, "id_cliente": 28, "puntuacion": 4, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2024-11-13", "votos_utiles": 21}
+{"id_resena": 62, "id_producto": 13, "id_cliente": 23, "puntuacion": 4, "comentario": "Muy buena relación calidad-precio", "fecha": "2024-06-05", "votos_utiles": 8}
+{"id_resena": 63, "id_producto": 5, "id_cliente": 66, "puntuacion": 4, "comentario": "Cumple lo que promete", "fecha": "2024-03-19", "votos_utiles": 0}
+{"id_resena": 64, "id_producto": 6, "id_cliente": 37, "puntuacion": 1, "comentario": "Muy caro para lo que ofrece", "fecha": "2024-10-01", "votos_utiles": 21}
+{"id_resena": 65, "id_producto": 40, "id_cliente": 23, "puntuacion": 3, "comentario": "Las instrucciones son poco claras", "fecha": "2025-02-13", "votos_utiles": 13}
+{"id_resena": 66, "id_producto": 22, "id_cliente": 31, "puntuacion": 5, "comentario": "Cumple lo que promete", "fecha": "2024-08-29", "votos_utiles": 27, "compra_verificada": false}
+{"id_resena": 67, "id_producto": 8, "id_cliente": 78, "puntuacion": 4, "comentario": "Llegó antes de lo previsto", "fecha": "2024-06-12", "votos_utiles": 8}
+{"id_resena": 68, "id_producto": 21, "id_cliente": 89, "puntuacion": 3, "comentario": "Hace su función, pero esperaba algo mejor", "fecha": "2024-03-02", "votos_utiles": 20}
+{"id_resena": 69, "id_producto": 23, "id_cliente": 6, "puntuacion": 3, "comentario": "Hace su función, pero esperaba algo mejor", "fecha": "2025-03-30", "votos_utiles": 0, "fotos": ["resena_69_1.jpg"]}
+{"id_resena": 70, "id_producto": 33, "id_cliente": 46, "puntuacion": "3", "comentario": "Bien, aunque el embalaje venía dañado", "fecha": "2025-04-27", "votos_utiles": 23}
+{"id_resena": 71, "id_producto": 20, "id_cliente": 15, "puntuacion": 1, "comentario": "No se parece a la foto", "fecha": "2024-11-26", "votos_utiles": 5}
+{"id_resena": 72, "id_producto": 34, "id_cliente": 68, "puntuacion": 1, "comentario": "Tuve que devolverlo", "fecha": "2025-09-14", "votos_utiles": 25}
+{"id_resena": 73, "id_producto": 14, "id_cliente": 9, "puntuacion": 4, "comentario": "Lo volvería a comprar", "fecha": "2024-12-02", "votos_utiles": 8}
+{"id_resena": 74, "id_producto": 6, "id_cliente": 28, "puntuacion": 5, "comentario": "Lo volvería a comprar", "fecha": "2024-12-16", "votos_utiles": 26, "fotos": ["resena_74_1.jpg", "resena_74_2.jpg"]}
+{"id_resena": 75, "id_producto": 17, "id_cliente": 95, "puntuacion": 4, "comentario": "Cumple lo que promete", "fecha": "2024-12-25", "votos_utiles": 1}
+{"id_resena": 76, "id_producto": 23, "id_cliente": 82, "puntuacion": 3, "comentario": "Correcto, sin más", "fecha": "2024-06-10", "votos_utiles": 11}
+{"id_resena": 77, "id_producto": 31, "id_cliente": 3, "puntuacion": 2, "comentario": "Dejó de funcionar a las dos semanas", "fecha": "2025-04-01", "votos_utiles": 0}
+{"id_resena": 78, "id_producto": 40, "id_cliente": 1, "puntuacion": 3, "comentario": "Bien, aunque el embalaje venía dañado", "fecha": "2024-01-10", "votos_utiles": 5, "compra_verificada": false}
+{"id_resena": 79, "id_producto": 36, "id_cliente": 56, "puntuacion": 4, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2025-04-17", "votos_utiles": 8}
+{"id_resena": 80, "id_producto": 30, "id_cliente": 79, "puntuacion": 5, "comentario": "Llegó antes de lo previsto", "fecha": "2025-11-15", "votos_utiles": 5}
+{"id_resena": 81, "id_producto": 11, "id_cliente": 9, "puntuacion": 4, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2025-05-28", "votos_utiles": 17, "fotos": ["resena_81_1.jpg", "resena_81_2.jpg", "resena_81_3.jpg"]}
+{"id_resena": 82, "id_producto": 31, "id_cliente": 96, "puntuacion": 3, "comentario": "Hace su función, pero esperaba algo mejor", "fecha": "2025-11-12", "votos_utiles": 6}
+{"id_resena": 83, "id_producto": 10, "id_cliente": 71, "puntuacion": 2, "comentario": "Dejó de funcionar a las dos semanas", "fecha": "2024-07-03", "votos_utiles": 4}
+{"id_resena": 84, "id_producto": 35, "id_cliente": 71, "puntuacion": 3, "comentario": "Las instrucciones son poco claras", "fecha": "2025-08-04", "votos_utiles": 0}
+{"id_resena": 85, "id_producto": 10, "id_cliente": 8, "puntuacion": 4, "comentario": "Llegó antes de lo previsto", "fecha": "2025-01-13", "votos_utiles": 0}
+{"id_resena": 86, "id_producto": 28, "id_cliente": 80, "puntuacion": 4, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2025-01-22", "votos_utiles": 19}
+{"id_resena": 87, "id_producto": 7, "id_cliente": 81, "puntuacion": 3, "comentario": "Hace su función, pero esperaba algo mejor", "fecha": "2024-03-11", "votos_utiles": 0}
+{"id_resena": 88, "id_producto": 1, "id_cliente": 3, "puntuacion": 5, "comentario": "Lo volvería a comprar", "fecha": "2024-08-31", "votos_utiles": 0}
+{"id_resena": 89, "id_producto": 28, "id_cliente": 19, "puntuacion": 5, "comentario": "Muy buena relación calidad-precio", "fecha": "2025-02-27", "votos_utiles": 0, "compra_verificada": false}
+{"id_resena": 90, "id_producto": 30, "id_cliente": 28, "puntuacion": 5, "comentario": "Lo volvería a comprar", "fecha": "2025-01-15", "votos_utiles": 11, "fotos": ["resena_90_1.jpg", "resena_90_2.jpg", "resena_90_3.jpg"]}
+{"id_resena": 91, "id_producto": 10, "id_cliente": 94, "puntuacion": 5, "comentario": "Lo volvería a comprar", "fecha": "2024-12-17", "votos_utiles": 8}
+{"id_resena": 92, "id_producto": 35, "id_cliente": 95, "puntuacion": 4, "comentario": "Llegó antes de lo previsto", "fecha": "2024-11-03", "votos_utiles": 25}
+{"id_resena": 93, "id_producto": 34, "id_cliente": 78, "puntuacion": 3, "comentario": "Bien, aunque el embalaje venía dañado", "fecha": "2025-01-10", "votos_utiles": 0}
+{"id_resena": 94, "id_producto": 2, "id_cliente": 5, "puntuacion": 5, "comentario": "Muy buena relación calidad-precio", "fecha": "2025-10-07", "votos_utiles": 9}
+{"id_resena": 95, "id_producto": 40, "id_cliente": 21, "puntuacion": 1, "comentario": "Muy caro para lo que ofrece", "fecha": "2024-09-25", "votos_utiles": 15}
+{"id_resena": 96, "id_producto": 31, "id_cliente": 73, "puntuacion": 4, "comentario": "Llegó antes de lo previsto", "fecha": "2024-03-28", "votos_utiles": 0, "fotos": ["resena_96_1.jpg", "resena_96_2.jpg"]}
+{"id_resena": 97, "id_producto": 22, "id_cliente": 22, "puntuacion": 2, "comentario": "Dejó de funcionar a las dos semanas", "fecha": "2025-09-06", "votos_utiles": 9}
+{"id_resena": 98, "id_producto": 25, "id_cliente": 12, "puntuacion": 4, "comentario": "Muy buena relación calidad-precio", "fecha": "2024-12-23", "votos_utiles": 1}
+{"id_resena": 99, "id_producto": 11, "id_cliente": 92, "puntuacion": 5, "comentario": "Lo volvería a comprar", "fecha": "2025-09-24", "votos_utiles": 19}
+{"id_resena": 100, "id_producto": 35, "id_cliente": 96, "puntuacion": 4, "comentario": "Muy buena relación calidad-precio", "fecha": "2025-07-15", "votos_utiles": 3}
+{"id_resena": 101, "id_producto": 40, "id_cliente": 29, "puntuacion": 5, "comentario": "Cumple lo que promete", "fecha": "2025-11-18", "votos_utiles": 6}
+{"id_resena": 102, "id_producto": 29, "id_cliente": 56, "puntuacion": 1, "comentario": "Tuve que devolverlo", "fecha": "2024-02-02", "votos_utiles": 13}
+{"id_resena": 103, "id_producto": 27, "id_cliente": 94, "puntuacion": 5, "comentario": "Muy buena relación calidad-precio", "fecha": "2025-10-16", "votos_utiles": 0}
+{"id_resena": 104, "id_producto": 14, "id_cliente": 43, "puntuacion": 2, "comentario": "Muy caro para lo que ofrece", "fecha": "2025-07-14", "votos_utiles": 12}
+{"id_resena": 105, "id_producto": 1, "id_cliente": 68, "puntuacion": 5, "comentario": "Llegó antes de lo previsto", "fecha": "2025-05-11", "votos_utiles": 7, "fotos": ["resena_105_1.jpg", "resena_105_2.jpg", "resena_105_3.jpg"]}
+{"id_resena": 106, "id_producto": 31, "id_cliente": 91, "puntuacion": 1, "comentario": "Tuve que devolverlo", "fecha": "2024-08-19", "votos_utiles": 11}
+{"id_resena": 107, "id_producto": 34, "id_cliente": 93, "puntuacion": 3, "comentario": "Hace su función, pero esperaba algo mejor", "fecha": "2024-07-28", "votos_utiles": 23}
+{"id_resena": 108, "id_producto": 20, "id_cliente": 96, "puntuacion": 1, "comentario": "Dejó de funcionar a las dos semanas", "fecha": "2025-08-19", "votos_utiles": 0}
+{"id_resena": 109, "id_producto": 26, "id_cliente": 29, "puntuacion": 4, "comentario": "Muy buena relación calidad-precio", "fecha": "2024-06-09", "votos_utiles": 27, "fotos": ["resena_109_1.jpg"], "compra_verificada": false}
+{"id_resena": 110, "id_producto": 4, "id_cliente": 84, "puntuacion": 3, "comentario": "Hace su función, pero esperaba algo mejor", "fecha": "2025-06-17", "votos_utiles": 0}
+{"id_resena": 111, "id_producto": 39, "id_cliente": 10, "puntuacion": 5, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2024-09-10", "votos_utiles": 7}
+{"id_resena": 112, "id_producto": 40, "id_cliente": 84, "puntuacion": 5, "comentario": "Cumple lo que promete", "fecha": "2024-03-20", "votos_utiles": 28, "compra_verificada": false}
+{"id_resena": 113, "id_producto": 28, "id_cliente": 24, "puntuacion": 5, "comentario": "Cumple lo que promete", "fecha": "2025-01-29", "votos_utiles": 16}
+{"id_resena": 114, "id_producto": 11, "id_cliente": 58, "puntuacion": 5, "comentario": "Llegó antes de lo previsto", "fecha": "2025-10-15", "votos_utiles": 9}
+{"id_resena": 115, "id_producto": 16, "id_cliente": 45, "puntuacion": 5, "comentario": "Llegó antes de lo previsto", "fecha": "2024-07-01", "votos_utiles": 19}
+{"id_resena": 116, "id_producto": 12, "id_cliente": 77, "puntuacion": 5, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2024-05-16", "votos_utiles": 13}
+{"id_resena": 117, "id_producto": 35, "id_cliente": 93, "puntuacion": 4, "comentario": "Llegó antes de lo previsto", "fecha": "2025-06-17", "votos_utiles": 1}
+{"id_resena": 118, "id_producto": 22, "id_cliente": 64, "puntuacion": 5, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2024-12-29", "votos_utiles": 15}
+{"id_resena": 119, "id_producto": 32, "id_cliente": 29, "puntuacion": 5, "comentario": "Cumple lo que promete", "fecha": "2025-06-18", "votos_utiles": 23}
+{"id_resena": 120, "id_producto": 20, "id_cliente": 24, "puntuacion": 5, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2025-10-01", "votos_utiles": 21, "compra_verificada": false}
+{"id_resena": 121, "id_producto": 17, "id_cliente": 35, "puntuacion": 5, "comentario": "Lo volvería a comprar", "fecha": "2024-09-12", "votos_utiles": 0}
+{"id_resena": 122, "id_producto": 6, "id_cliente": 90, "puntuacion": 4, "comentario": "Llegó antes de lo previsto", "fecha": "2025-06-17", "votos_utiles": 27}
+{"id_resena": 123, "id_producto": 11, "id_cliente": 47, "puntuacion": 5, "comentario": "Llegó antes de lo previsto", "fecha": "2024-06-04", "votos_utiles": 28}
+{"id_resena": 124, "id_producto": 22, "id_cliente": 50, "puntuacion": 4, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2024-04-27", "votos_utiles": 26}
+{"id_resena": 125, "id_producto": 5, "id_cliente": 94, "puntuacion": 5, "comentario": "Lo volvería a comprar", "fecha": "2024-09-11", "votos_utiles": 27}
+{"id_resena": 126, "id_producto": 15, "id_cliente": 82, "puntuacion": 5, "comentario": "Lo volvería a comprar", "fecha": "2024-04-18", "votos_utiles": 10}
+{"id_resena": 127, "id_producto": 4, "id_cliente": 86, "puntuacion": 5, "comentario": "Muy buena relación calidad-precio", "fecha": "2024-11-08", "votos_utiles": 24, "fotos": ["resena_127_1.jpg", "resena_127_2.jpg", "resena_127_3.jpg"]}
+{"id_resena": 128, "id_producto": 8, "id_cliente": 26, "puntuacion": 5, "comentario": "Lo volvería a comprar", "fecha": "2025-02-19", "votos_utiles": 18}
+{"id_resena": 129, "id_producto": 9, "id_cliente": 40, "puntuacion": 2, "comentario": "Dejó de funcionar a las dos semanas", "fecha": "2025-06-27", "votos_utiles": 0}
+{"id_resena": 130, "id_producto": 22, "id_cliente": 55, "puntuacion": 5, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2025-07-22", "votos_utiles": 6, "fotos": ["resena_130_1.jpg", "resena_130_2.jpg"], "compra_verificada": false}
+{"id_resena": 131, "id_producto": 13, "id_cliente": 86, "puntuacion": 4, "comentario": "Cumple lo que promete", "fecha": "2025-10-12", "votos_utiles": 21}
+{"id_resena": 132, "id_producto": 22, "id_cliente": 69, "puntuacion": 5, "comentario": "Lo volvería a comprar", "fecha": "2025-01-28", "votos_utiles": 0, "compra_verificada": false}
+{"id_resena": 133, "id_producto": 1, "id_cliente": 82, "puntuacion": 4, "comentario": "Cumple lo que promete", "fecha": "2024-04-29", "votos_utiles": 16}
+{"id_resena": 134, "id_producto": 3, "id_cliente": 40, "puntuacion": 2, "comentario": "Muy caro para lo que ofrece", "fecha": "2024-11-19", "votos_utiles": 5}
+{"id_resena": 135, "id_producto": 23, "id_cliente": 98, "puntuacion": 4, "comentario": "Lo volvería a comprar", "fecha": "2025-10-29", "votos_utiles": 25, "compra_verificada": false}
+{"id_resena": 136, "id_producto": 2, "id_cliente": 49, "puntuacion": 4, "comentario": "Lo volvería a comprar", "fecha": "2024-10-23", "votos_utiles": 11}
+{"id_resena": 137, "id_producto": 29, "id_cliente": 6, "puntuacion": 4, "comentario": "Muy buena relación calidad-precio", "fecha": "2024-11-04", "votos_utiles": 22}
+{"id_resena": 138, "id_producto": 36, "id_cliente": 38, "puntuacion": 5, "comentario": "Muy buena relación calidad-precio", "fecha": "2024-01-31", "votos_utiles": 9, "fotos": ["resena_138_1.jpg"]}
+{"id_resena": 139, "id_producto": 1, "id_cliente": 20, "puntuacion": 5, "comentario": "Cumple lo que promete", "fecha": "2024-11-28", "votos_utiles": 17, "fotos": ["resena_139_1.jpg", "resena_139_2.jpg", "resena_139_3.jpg"]}
+{"id_resena": 140, "id_producto": 27, "id_cliente": 10, "puntuacion": 4, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2024-06-28", "votos_utiles": 10}
+{"id_resena": 141, "id_producto": 22, "id_cliente": 93, "puntuacion": 3, "comentario": "Hace su función, pero esperaba algo mejor", "fecha": "2025-09-01", "votos_utiles": 12}
+{"id_resena": 142, "id_producto": 4, "id_cliente": 26, "puntuacion": 4, "comentario": "Cumple lo que promete", "fecha": "2025-06-26", "votos_utiles": 29, "fotos": ["resena_142_1.jpg"]}
+{"id_resena": 143, "id_producto": 40, "id_cliente": 16, "puntuacion": 4, "comentario": "Cumple lo que promete", "fecha": "2024-02-04", "votos_utiles": 22}
+{"id_resena": 144, "id_producto": 16, "id_cliente": 85, "puntuacion": 4, "comentario": "Muy buena relación calidad-precio", "fecha": "2025-03-05", "votos_utiles": 0}
+{"id_resena": 145, "id_producto": 40, "id_cliente": 46, "puntuacion": 2, "comentario": "No se parece a la foto", "fecha": "2024-12-18", "votos_utiles": 20}
+{"id_resena": 146, "id_producto": 36, "id_cliente": 35, "puntuacion": 1, "comentario": "No se parece a la foto", "fecha": "2024-02-01", "votos_utiles": 15}
+{"id_resena": 147, "id_producto": 24, "id_cliente": 43, "puntuacion": 1, "comentario": "No se parece a la foto", "fecha": "2024-08-25", "votos_utiles": 25}
+{"id_resena": 148, "id_producto": 1, "id_cliente": 100, "puntuacion": 5, "comentario": "Cumple lo que promete", "fecha": "2024-04-16", "votos_utiles": 5}
+{"id_resena": 149, "id_producto": 30, "id_cliente": 52, "puntuacion": 5, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2025-07-16", "votos_utiles": 11}
+{"id_resena": 150, "id_producto": 10, "id_cliente": 2, "puntuacion": 1, "comentario": "Muy caro para lo que ofrece", "fecha": "2025-12-17", "votos_utiles": 12, "fotos": ["resena_150_1.jpg", "resena_150_2.jpg", "resena_150_3.jpg"]}
+{"id_resena": 151, "id_producto": 16, "id_cliente": 73, "puntuacion": 4, "comentario": "Muy buena relación calidad-precio", "fecha": "2024-11-04", "votos_utiles": 1}
+{"id_resena": 152, "id_producto": 5, "id_cliente": 72, "puntuacion": 4, "comentario": "Muy buena relación calidad-precio", "fecha": "2024-04-07", "votos_utiles": 20, "fotos": ["resena_152_1.jpg", "resena_152_2.jpg", "resena_152_3.jpg"]}
+{"id_resena": 153, "id_producto": 26, "id_cliente": 19, "puntuacion": 5, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2025-09-30", "votos_utiles": 1, "fotos": ["resena_153_1.jpg", "resena_153_2.jpg"]}
+{"id_resena": 154, "id_producto": 41, "id_cliente": 87, "puntuacion": 2, "comentario": "No se parece a la foto", "fecha": "2025-05-21", "votos_utiles": 10, "compra_verificada": false}
+{"id_resena": 155, "id_producto": 4, "id_cliente": 43, "puntuacion": 5, "comentario": "Lo volvería a comprar", "fecha": "2025-05-30", "votos_utiles": 5}
+{"id_resena": 156, "id_producto": 3, "id_cliente": 88, "puntuacion": 2, "comentario": "Dejó de funcionar a las dos semanas", "fecha": "2024-04-29", "votos_utiles": 13}
+{"id_resena": 157, "id_producto": 27, "id_cliente": 68, "puntuacion": 3, "comentario": "Hace su función, pero esperaba algo mejor", "fecha": "2025-02-18", "votos_utiles": 9}
+{"id_resena": 158, "id_producto": 15, "id_cliente": 85, "puntuacion": 4, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2025-07-06", "votos_utiles": 14}
+{"id_resena": 159, "id_producto": 3, "id_cliente": 68, "puntuacion": 4, "comentario": "Muy buena relación calidad-precio", "fecha": "2025-03-29", "votos_utiles": 9}
+{"id_resena": 160, "id_producto": 8, "id_cliente": 75, "puntuacion": 4, "comentario": "Muy buena relación calidad-precio", "fecha": "2025-07-16", "votos_utiles": 25}
+{"id_resena": 161, "id_producto": 24, "id_cliente": 5, "puntuacion": 3, "comentario": "Hace su función, pero esperaba algo mejor", "fecha": "2024-12-25", "votos_utiles": 15}
+{"id_resena": 162, "id_producto": 34, "id_cliente": 33, "puntuacion": 3, "comentario": "Correcto, sin más", "fecha": "2025-04-10", "votos_utiles": 0}
+{"id_resena": 163, "id_producto": 39, "id_cliente": 27, "puntuacion": 4, "comentario": "Cumple lo que promete", "fecha": "2024-09-13", "votos_utiles": 2}
+{"id_resena": 164, "id_producto": 30, "id_cliente": 43, "puntuacion": 4, "comentario": "Lo volvería a comprar", "fecha": "2025-05-07", "votos_utiles": 14}
+{"id_resena": 165, "id_producto": 21, "id_cliente": 46, "puntuacion": 3, "comentario": "Correcto, sin más", "fecha": "2025-12-18", "votos_utiles": 0}
+{"id_resena": 166, "id_producto": 15, "id_cliente": 74, "puntuacion": 4, "comentario": "Muy buena relación calidad-precio", "fecha": "2024-12-20", "votos_utiles": 10, "fotos": ["resena_166_1.jpg", "resena_166_2.jpg", "resena_166_3.jpg"]}
+{"id_resena": 167, "id_producto": 41, "id_cliente": 65, "puntuacion": 2, "comentario": "Dejó de funcionar a las dos semanas", "fecha": "2024-04-26", "votos_utiles": 11}
+{"id_resena": 168, "id_producto": 22, "id_cliente": 27, "puntuacion": 3, "comentario": "Bien, aunque el embalaje venía dañado", "fecha": "2025-02-26", "votos_utiles": 0}
+{"id_resena": 169, "id_producto": 7, "id_cliente": 46, "puntuacion": 5, "comentario": "Llegó antes de lo previsto", "fecha": "2024-05-06", "votos_utiles": 21}
+{"id_resena": 170, "id_producto": 41, "id_cliente": 67, "puntuacion": 5, "comentario": "Lo volvería a comprar", "fecha": "2025-11-29", "votos_utiles": 20}
+{"id_resena": 171, "id_producto": 26, "id_cliente": 10, "puntuacion": 5, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2024-02-08", "votos_utiles": 20}
+{"id_resena": 172, "id_producto": 33, "id_cliente": 33, "puntuacion": 3, "comentario": "Bien, aunque el embalaje venía dañado", "fecha": "2024-11-30", "votos_utiles": 10}
+{"id_resena": 173, "id_producto": 2, "id_cliente": 9, "puntuacion": 4, "comentario": "Muy buena relación calidad-precio", "fecha": "2025-05-26", "votos_utiles": 3}
+{"id_resena": 174, "id_producto": 27, "id_cliente": 53, "puntuacion": 5, "comentario": "Cumple lo que promete", "fecha": "2025-11-27", "votos_utiles": 13, "fotos": ["resena_174_1.jpg"]}
+{"id_resena": 175, "id_producto": 24, "id_cliente": 59, "puntuacion": 1, "comentario": "Muy caro para lo que ofrece", "fecha": "2024-07-05", "votos_utiles": 27}
+{"id_resena": 176, "id_producto": 7, "id_cliente": 20, "puntuacion": 4, "comentario": "Cumple lo que promete", "fecha": "2025-07-27", "votos_utiles": 11}
+{"id_resena": 177, "id_producto": 5, "id_cliente": 54, "puntuacion": 4, "comentario": "Lo volvería a comprar", "fecha": "2024-01-01", "votos_utiles": 0}
+{"id_resena": 178, "id_producto": 14, "id_cliente": 41, "puntuacion": 4, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2025-10-27", "votos_utiles": 3, "compra_verificada": false}
+{"id_resena": 179, "id_producto": 33, "id_cliente": 15, "puntuacion": 5, "comentario": "Cumple lo que promete", "fecha": "2024-03-03", "votos_utiles": 12, "fotos": ["resena_179_1.jpg", "resena_179_2.jpg", "resena_179_3.jpg"]}
+{"id_resena": 180, "id_producto": 4, "id_cliente": 95, "puntuacion": 3, "comentario": "Bien, aunque el embalaje venía dañado", "fecha": "2024-05-20", "votos_utiles": 20}
+{"id_resena": 181, "id_producto": 12, "id_cliente": 48, "puntuacion": 4, "comentario": "Cumple lo que promete", "fecha": "2025-04-19", "votos_utiles": 18}
+{"id_resena": 182, "id_producto": 12, "id_cliente": 87, "puntuacion": 3, "comentario": "Bien, aunque el embalaje venía dañado", "fecha": "2024-04-20", "votos_utiles": 13}
+{"id_resena": 183, "id_producto": 3, "id_cliente": 15, "puntuacion": 2, "comentario": "Dejó de funcionar a las dos semanas", "fecha": "2024-02-08", "votos_utiles": 0}
+{"id_resena": 184, "id_producto": 27, "id_cliente": 30, "puntuacion": 5, "comentario": "Cumple lo que promete", "fecha": "2025-01-15", "votos_utiles": 0}
+{"id_resena": 185, "id_producto": 38, "id_cliente": 83, "puntuacion": 5, "comentario": "Muy buena relación calidad-precio", "fecha": "2024-10-21", "votos_utiles": 3}
+{"id_resena": 186, "id_producto": 7, "id_cliente": 19, "puntuacion": 1, "comentario": "Tuve que devolverlo", "fecha": "2025-07-14", "votos_utiles": 16}
+{"id_resena": 187, "id_producto": 30, "id_cliente": 37, "puntuacion": 5, "comentario": "Muy buena relación calidad-precio", "fecha": "2024-07-15", "votos_utiles": 14, "compra_verificada": false}
+{"id_resena": 188, "id_producto": 18, "id_cliente": 40, "puntuacion": 4, "comentario": "Muy buena relación calidad-precio", "fecha": "2024-07-10", "votos_utiles": 24}
+{"id_resena": 189, "id_producto": 36, "id_cliente": 27, "puntuacion": 5, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2024-08-09", "votos_utiles": 8, "fotos": ["resena_189_1.jpg"]}
+{"id_resena": 190, "id_producto": 24, "id_cliente": 99, "puntuacion": 5, "comentario": "Cumple lo que promete", "fecha": "2025-09-05", "votos_utiles": 16, "fotos": ["resena_190_1.jpg", "resena_190_2.jpg", "resena_190_3.jpg"]}
+{"id_resena": 191, "id_producto": 33, "id_cliente": 34, "puntuacion": 2, "comentario": "Muy caro para lo que ofrece", "fecha": "2024-06-14", "votos_utiles": 18, "compra_verificada": false}
+{"id_resena": 192, "id_producto": 15, "id_cliente": 51, "puntuacion": 4, "comentario": "Muy buena relación calidad-precio", "fecha": "2025-05-22", "votos_utiles": 26}
+{"id_resena": 193, "id_producto": 2, "id_cliente": 70, "puntuacion": 4, "comentario": "Lo volvería a comprar", "fecha": "2024-04-16", "votos_utiles": 4, "fotos": ["resena_193_1.jpg", "resena_193_2.jpg"]}
+{"id_resena": 194, "id_producto": 39, "id_cliente": 23, "puntuacion": 5, "comentario": "Llegó antes de lo previsto", "fecha": "2025-04-22", "votos_utiles": 0}
+{"id_resena": 195, "id_producto": 6, "id_cliente": 79, "puntuacion": 4, "comentario": "Llegó antes de lo previsto", "fecha": "2025-06-30", "votos_utiles": 5}
+{"id_resena": 196, "id_producto": 3, "id_cliente": 2, "puntuacion": 4, "comentario": "Lo volvería a comprar", "fecha": "2025-10-03", "votos_utiles": 8}
+{"id_resena": 197, "id_producto": 12, "id_cliente": 42, "puntuacion": 5, "comentario": "Llegó antes de lo previsto", "fecha": "2024-12-09", "votos_utiles": 28, "fotos": ["resena_197_1.jpg"]}
+{"id_resena": 198, "id_producto": 1, "id_cliente": 63, "puntuacion": 3, "comentario": "Correcto, sin más", "fecha": "2025-07-01", "votos_utiles": 0}
+{"id_resena": 199, "id_producto": 13, "id_cliente": 92, "puntuacion": 5, "comentario": "Muy buena relación calidad-precio", "fecha": "2024-09-28", "votos_utiles": 1}
+{"id_resena": 200, "id_producto": 21, "id_cliente": 55, "puntuacion": 4, "comentario": "Llegó antes de lo previsto", "fecha": "2024-08-11", "votos_utiles": 0}
+{"id_resena": 201, "id_producto": 31, "id_cliente": 46, "puntuacion": 5, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2025-09-03", "votos_utiles": 26}
+{"id_resena": 202, "id_producto": 32, "id_cliente": 59, "puntuacion": 5, "comentario": "Llegó antes de lo previsto", "fecha": "2024-01-29", "votos_utiles": 14, "fotos": ["resena_202_1.jpg"], "compra_verificada": false}
+{"id_resena": 203, "id_producto": 12, "id_cliente": 99, "puntuacion": 4, "comentario": "Cumple lo que promete", "fecha": "2024-02-12", "votos_utiles": 0, "fotos": ["resena_203_1.jpg", "resena_203_2.jpg", "resena_203_3.jpg"]}
+{"id_resena": 204, "id_producto": 11, "id_cliente": 96, "puntuacion": 4, "comentario": "Llegó antes de lo previsto", "fecha": "2025-04-06", "votos_utiles": 0, "compra_verificada": false}
+{"id_resena": 205, "id_producto": 16, "id_cliente": 37, "puntuacion": 5, "comentario": "Muy buena relación calidad-precio", "fecha": "2025-09-20", "votos_utiles": 15}
+{"id_resena": 206, "id_producto": 5, "id_cliente": 81, "puntuacion": 5, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2024-01-06", "votos_utiles": 8}
+{"id_resena": 207, "id_producto": 37, "id_cliente": 82, "puntuacion": 3, "comentario": "Hace su función, pero esperaba algo mejor", "fecha": "2025-04-01", "votos_utiles": 21}
+{"id_resena": 208, "id_producto": 15, "id_cliente": 83, "puntuacion": 4, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2024-09-05", "votos_utiles": 4}
+{"id_resena": 209, "id_producto": 19, "id_cliente": 32, "puntuacion": 3, "comentario": "Las instrucciones son poco claras", "fecha": "2024-01-21", "votos_utiles": 24, "fotos": ["resena_209_1.jpg"]}
+{"id_resena": 210, "id_producto": 10, "id_cliente": 70, "puntuacion": 5, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2025-08-28", "votos_utiles": 19, "compra_verificada": false}
+{"id_resena": 211, "id_producto": 3, "id_cliente": 86, "puntuacion": 1, "comentario": "Muy caro para lo que ofrece", "fecha": "2025-11-02", "votos_utiles": 27}
+{"id_resena": 212, "id_producto": 1, "id_cliente": 9, "puntuacion": 5, "comentario": "Lo volvería a comprar", "fecha": "2024-05-20", "votos_utiles": 26}
+{"id_resena": 213, "id_producto": 9, "id_cliente": 37, "puntuacion": 5, "comentario": "Cumple lo que promete", "fecha": "2024-03-25", "votos_utiles": 29}
+{"id_resena": 214, "id_producto": 3, "id_cliente": 48, "puntuacion": 4, "comentario": "Muy buena relación calidad-precio", "fecha": "2024-05-30", "votos_utiles": 18, "fotos": ["resena_214_1.jpg", "resena_214_2.jpg", "resena_214_3.jpg"]}
+{"id_resena": 215, "id_producto": 10, "id_cliente": 36, "puntuacion": 4, "comentario": "Muy buena relación calidad-precio", "fecha": "2025-06-07", "votos_utiles": 0}
+{"id_resena": 216, "id_producto": 11, "id_cliente": 36, "puntuacion": 5, "comentario": "Cumple lo que promete", "fecha": "2024-12-05", "votos_utiles": 5, "compra_verificada": false}
+{"id_resena": 217, "id_producto": 22, "id_cliente": 21, "puntuacion": 1, "comentario": "Muy caro para lo que ofrece", "fecha": "2025-08-31", "votos_utiles": 9}
+{"id_resena": 218, "id_producto": 9, "id_cliente": 46, "puntuacion": 3, "comentario": "Las instrucciones son poco claras", "fecha": "2025-08-30", "votos_utiles": 18}
+{"id_resena": 219, "id_producto": 7, "id_cliente": 95, "puntuacion": 4, "comentario": "Muy buena relación calidad-precio", "fecha": "2025-06-27", "votos_utiles": 0}
+{"id_resena": 220, "id_producto": 26, "id_cliente": 1, "puntuacion": 3, "comentario": "Bien, aunque el embalaje venía dañado", "fecha": "2024-03-22", "votos_utiles": 0}
+{"id_resena": 221, "id_producto": 22, "id_cliente": 45, "puntuacion": 4, "comentario": "Llegó antes de lo previsto", "fecha": "2024-11-03", "votos_utiles": 0, "fotos": ["resena_221_1.jpg", "resena_221_2.jpg", "resena_221_3.jpg"]}
+{"id_resena": 222, "id_producto": 24, "id_cliente": 40, "puntuacion": 1, "comentario": "No se parece a la foto", "fecha": "2025-12-19", "votos_utiles": 28}
+{"id_resena": 223, "id_producto": 1, "id_cliente": 62, "puntuacion": 4, "comentario": "Llegó antes de lo previsto", "fecha": "2024-02-04", "votos_utiles": 2}
+{"id_resena": 224, "id_producto": 3, "id_cliente": 28, "puntuacion": 4, "comentario": "Cumple lo que promete", "fecha": "2024-11-21", "votos_utiles": 0}
+{"id_resena": 225, "id_producto": 23, "id_cliente": 19, "puntuacion": 4, "comentario": "Lo volvería a comprar", "fecha": "2024-03-05", "votos_utiles": 1, "compra_verificada": false}
+{"id_resena": 226, "id_producto": 38, "id_cliente": 27, "puntuacion": 3, "comentario": "Bien, aunque el embalaje venía dañado", "fecha": "2025-06-09", "votos_utiles": 24, "fotos": ["resena_226_1.jpg", "resena_226_2.jpg", "resena_226_3.jpg"]}
+{"id_resena": 227, "id_producto": 11, "id_cliente": 45, "puntuacion": 2, "comentario": "Dejó de funcionar a las dos semanas", "fecha": "2025-01-13", "votos_utiles": 0}
+{"id_resena": 228, "id_producto": 9, "id_cliente": 60, "puntuacion": 2, "comentario": "Muy caro para lo que ofrece", "fecha": "2024-06-07", "votos_utiles": 0, "fotos": ["resena_228_1.jpg", "resena_228_2.jpg"]}
+{"id_resena": 229, "id_producto": 28, "id_cliente": 43, "puntuacion": 5, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2025-06-27", "votos_utiles": 25}
+{"id_resena": 230, "id_producto": 2, "id_cliente": 99, "puntuacion": 5, "comentario": "Llegó antes de lo previsto", "fecha": "2024-05-14", "votos_utiles": 2}
+{"id_resena": 231, "id_producto": 11, "id_cliente": 73, "puntuacion": 3, "comentario": "Bien, aunque el embalaje venía dañado", "fecha": "2025-12-14", "votos_utiles": 3}
+{"id_resena": 232, "id_producto": 41, "id_cliente": 92, "puntuacion": 2, "comentario": "Muy caro para lo que ofrece", "fecha": "2025-08-21", "votos_utiles": 19}
+{"id_resena": 233, "id_producto": 1, "id_cliente": 41, "puntuacion": 4, "comentario": "Muy buena relación calidad-precio", "fecha": "2024-08-29", "votos_utiles": 18}
+{"id_resena": 234, "id_producto": 6, "id_cliente": 39, "puntuacion": 5, "comentario": "Llegó antes de lo previsto", "fecha": "2025-12-16", "votos_utiles": 0}
+{"id_resena": 235, "id_producto": 5, "id_cliente": 9, "puntuacion": 5, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2024-12-31", "votos_utiles": 22}
+{"id_resena": 236, "id_producto": 4, "id_cliente": 91, "puntuacion": 5, "comentario": "Cumple lo que promete", "fecha": "2024-09-22", "votos_utiles": 4}
+{"id_resena": 237, "id_producto": 36, "id_cliente": 42, "puntuacion": 4, "comentario": "Cumple lo que promete", "fecha": "2024-07-10", "votos_utiles": 0}
+{"id_resena": 238, "id_producto": 19, "id_cliente": 84, "puntuacion": 3, "comentario": "Hace su función, pero esperaba algo mejor", "fecha": "2025-04-08", "votos_utiles": 2}
+{"id_resena": 239, "id_producto": 21, "id_cliente": 87, "puntuacion": 5, "comentario": "Lo volvería a comprar", "fecha": "2025-05-27", "votos_utiles": 14, "compra_verificada": false}
+{"id_resena": 240, "id_producto": 16, "id_cliente": 1, "puntuacion": 3, "comentario": "Las instrucciones son poco claras", "fecha": "2025-09-08", "votos_utiles": 23}
+{"id_resena": 241, "id_producto": 26, "id_cliente": 18, "puntuacion": 2, "comentario": "Muy caro para lo que ofrece", "fecha": "2024-07-25", "votos_utiles": 28}
+{"id_resena": 242, "id_producto": 28, "id_cliente": 95, "puntuacion": 5, "comentario": "Lo volvería a comprar", "fecha": "2024-05-07", "votos_utiles": 0}
+{"id_resena": 243, "id_producto": 5, "id_cliente": 46, "puntuacion": 5, "comentario": "Muy buena relación calidad-precio", "fecha": "2025-01-15", "votos_utiles": 0}
+{"id_resena": 244, "id_producto": 32, "id_cliente": 39, "puntuacion": 4, "comentario": "Cumple lo que promete", "fecha": "2025-01-11", "votos_utiles": 9, "fotos": ["resena_244_1.jpg", "resena_244_2.jpg"]}
+{"id_resena": 245, "id_producto": 31, "id_cliente": 77, "puntuacion": 2, "comentario": "Muy caro para lo que ofrece", "fecha": "2024-07-30", "votos_utiles": 0, "fotos": ["resena_245_1.jpg", "resena_245_2.jpg"], "compra_verificada": false}
+{"id_resena": 246, "id_producto": 31, "id_cliente": 69, "puntuacion": 3, "comentario": "Las instrucciones son poco claras", "fecha": "2025-11-03", "votos_utiles": 8, "fotos": ["resena_246_1.jpg", "resena_246_2.jpg", "resena_246_3.jpg"], "compra_verificada": false}
+{"id_resena": 247, "id_producto": 34, "id_cliente": 37, "puntuacion": 5, "comentario": "Muy buena relación calidad-precio", "fecha": "2025-08-03", "votos_utiles": 28, "fotos": ["resena_247_1.jpg", "resena_247_2.jpg"]}
+{"id_resena": 248, "id_producto": 23, "id_cliente": 97, "puntuacion": 2, "comentario": "Tuve que devolverlo", "fecha": "2024-09-26", "votos_utiles": 17}
+{"id_resena": 249, "id_producto": 24, "id_cliente": 82, "puntuacion": 4, "comentario": "Llegó antes de lo previsto", "fecha": "2024-09-04", "votos_utiles": 0}
+{"id_resena": 250, "id_producto": 1, "id_cliente": 91, "puntuacion": 5, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2024-06-12", "votos_utiles": 8}
+{"id_resena": 251, "id_producto": 11, "id_cliente": 3, "puntuacion": 4, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2025-03-08", "votos_utiles": 24, "fotos": ["resena_251_1.jpg"]}
+{"id_resena": 252, "id_producto": 11, "id_cliente": 75, "puntuacion": 5, "comentario": "Muy buena relación calidad-precio", "fecha": "2024-12-30", "votos_utiles": 0}
+{"id_resena": 253, "id_producto": 5, "id_cliente": 87, "puntuacion": 5, "comentario": "Cumple lo que promete", "fecha": "2024-12-07", "votos_utiles": 0}
+{"id_resena": 254, "id_producto": 18, "id_cliente": 37, "puntuacion": 5, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2025-08-08", "votos_utiles": 6}
+{"id_resena": 255, "id_producto": 24, "id_cliente": 76, "puntuacion": 4, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2025-05-14", "votos_utiles": 0}
+{"id_resena": 256, "id_producto": 22, "id_cliente": 1, "puntuacion": 5, "comentario": "Llegó antes de lo previsto", "fecha": "2024-03-02", "votos_utiles": 18}
+{"id_resena": 257, "id_producto": 21, "id_cliente": 81, "puntuacion": 5, "comentario": "Lo volvería a comprar", "fecha": "2025-06-22", "votos_utiles": 16}
+{"id_resena": 258, "id_producto": 1, "id_cliente": 79, "puntuacion": 2, "comentario": "Tuve que devolverlo", "fecha": "2024-09-19", "votos_utiles": 2}
+{"id_resena": 259, "id_producto": 23, "id_cliente": 87, "puntuacion": 3, "comentario": "Hace su función, pero esperaba algo mejor", "fecha": "2025-01-19", "votos_utiles": 20}
+{"id_resena": 260, "id_producto": 8, "id_cliente": 24, "puntuacion": 3, "comentario": "Correcto, sin más", "fecha": "2024-04-22", "votos_utiles": 10}
+{"id_resena": 261, "id_producto": 25, "id_cliente": 23, "puntuacion": 5, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2024-01-24", "votos_utiles": 22}
+{"id_resena": 262, "id_producto": 29, "id_cliente": 95, "puntuacion": 5, "comentario": "Lo volvería a comprar", "fecha": "2025-08-17", "votos_utiles": 21}
+{"id_resena": 263, "id_producto": 41, "id_cliente": 90, "puntuacion": 5, "comentario": "Muy buena relación calidad-precio", "fecha": "2024-09-05", "votos_utiles": 18, "compra_verificada": false}
+{"id_resena": 264, "id_cliente": 67, "puntuacion": 4, "comentario": "Muy buena relación calidad-precio", "fecha": "2024-03-06", "votos_utiles": 0}
+{"id_resena": 265, "id_producto": 11, "id_cliente": 30, "puntuacion": 1, "comentario": "Dejó de funcionar a las dos semanas", "fecha": "2024-04-28", "votos_utiles": 0}
+{"id_resena": 266, "id_producto": 17, "id_cliente": 27, "puntuacion": 4, "comentario": "Muy buena relación calidad-precio", "fecha": "2024-09-06", "votos_utiles": 0}
+{"id_resena": 267, "id_producto": 39, "id_cliente": 16, "puntuacion": 5, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2024-05-24", "votos_utiles": 23}
+{"id_resena": 268, "id_producto": 29, "id_cliente": 62, "puntuacion": 4, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2024-02-13", "votos_utiles": 7, "fotos": ["resena_268_1.jpg", "resena_268_2.jpg"]}
+{"id_resena": 269, "id_producto": 7, "id_cliente": 98, "puntuacion": 4, "comentario": "Lo volvería a comprar", "fecha": "2025-06-21", "votos_utiles": 9}
+{"id_resena": 270, "id_producto": 13, "id_cliente": 45, "puntuacion": 5, "comentario": "Muy buena relación calidad-precio", "fecha": "2024-12-28", "votos_utiles": 0, "fotos": ["resena_270_1.jpg"]}
+{"id_resena": 271, "id_producto": 8, "id_cliente": 41, "puntuacion": 4, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2024-09-14", "votos_utiles": 26}
+{"id_resena": 272, "id_producto": 1, "id_cliente": 74, "puntuacion": 4, "comentario": "Llegó antes de lo previsto", "fecha": "2025-12-12", "votos_utiles": 0}
+{"id_resena": 273, "id_producto": 36, "id_cliente": 17, "puntuacion": 4, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2024-09-05", "votos_utiles": 0}
+{"id_resena": 274, "id_producto": 5, "id_cliente": 25, "puntuacion": 1, "comentario": "Muy caro para lo que ofrece", "fecha": "2025-03-11", "votos_utiles": 0}
+{"id_resena": 275, "id_producto": 12, "id_cliente": 94, "puntuacion": 5, "comentario": "Muy buena relación calidad-precio", "fecha": "2024-08-08", "votos_utiles": 0}
+{"id_resena": 276, "id_producto": 1, "id_cliente": 24, "puntuacion": 4, "comentario": "Cumple lo que promete", "fecha": "2025-05-18", "votos_utiles": 26}
+{"id_resena": 277, "id_producto": 38, "id_cliente": 37, "puntuacion": 2, "comentario": "Muy caro para lo que ofrece", "fecha": "2025-10-19", "votos_utiles": 0}
+{"id_resena": 278, "id_producto": 15, "id_cliente": 79, "puntuacion": 3, "comentario": "Hace su función, pero esperaba algo mejor", "fecha": "2025-01-02", "votos_utiles": 23}
+{"id_resena": 279, "id_producto": 15, "id_cliente": 28, "puntuacion": 3, "comentario": "Correcto, sin más", "fecha": "2024-07-27", "votos_utiles": 0}
+{"id_resena": 280, "id_producto": 21, "id_cliente": 50, "puntuacion": 1, "comentario": "No se parece a la foto", "fecha": "2025-02-03", "votos_utiles": 0}
+{"id_resena": 281, "id_producto": 16, "id_cliente": 68, "puntuacion": 1, "comentario": "Muy caro para lo que ofrece", "fecha": "2024-01-18", "votos_utiles": 0}
+{"id_resena": 282, "id_producto": 38, "id_cliente": 55, "puntuacion": 5, "comentario": "Cumple lo que promete", "fecha": "2025-12-23", "votos_utiles": 0}
+{"id_resena": 283, "id_producto": 23, "id_cliente": 40, "puntuacion": 5, "comentario": "Lo volvería a comprar", "fecha": "2024-12-06", "votos_utiles": 20, "fotos": ["resena_283_1.jpg", "resena_283_2.jpg"]}
+{"id_resena": 284, "id_producto": 5, "id_cliente": 37, "puntuacion": 4, "comentario": "Lo volvería a comprar", "fecha": "2025-07-13", "votos_utiles": 4}
+{"id_resena": 285, "id_producto": 15, "id_cliente": 67, "puntuacion": 5, "comentario": "Llegó antes de lo previsto", "fecha": "2025-04-14", "votos_utiles": 0}
+{"id_resena": 286, "id_producto": 37, "id_cliente": 88, "puntuacion": 2, "comentario": "No se parece a la foto", "fecha": "2024-03-17", "votos_utiles": 14}
+{"id_resena": 287, "id_producto": 11, "id_cliente": 71, "puntuacion": 4, "comentario": "Lo volvería a comprar", "fecha": "2024-04-18", "votos_utiles": 14, "fotos": ["resena_287_1.jpg"]}
+{"id_resena": 288, "id_producto": 17, "id_cliente": 24, "puntuacion": 5, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2025-03-05", "votos_utiles": 0, "fotos": ["resena_288_1.jpg", "resena_288_2.jpg", "resena_288_3.jpg"]}
+{"id_resena": 289, "id_producto": 10, "id_cliente": 37, "puntuacion": 3, "comentario": "Correcto, sin más", "fecha": "2025-03-11", "votos_utiles": 9, "fotos": ["resena_289_1.jpg", "resena_289_2.jpg", "resena_289_3.jpg"], "compra_verificada": false}
+{"id_resena": 290, "id_producto": 5, "id_cliente": 36, "puntuacion": 5, "comentario": "Lo volvería a comprar", "fecha": "2024-05-04", "votos_utiles": 21}
+{"id_resena": 291, "id_producto": 18, "id_cliente": 98, "puntuacion": 2, "comentario": "No se parece a la foto", "fecha": "2025-12-17", "votos_utiles": 10}
+{"id_resena": 292, "id_producto": 16, "id_cliente": 6, "puntuacion": 5, "comentario": "Lo volvería a comprar", "fecha": "2024-07-22", "votos_utiles": 4}
+{"id_resena": 293, "id_producto": 6, "id_cliente": 100, "puntuacion": 5, "comentario": "Llegó antes de lo previsto", "fecha": "2025-10-19", "votos_utiles": 6}
+{"id_resena": 294, "id_producto": 23, "id_cliente": 76, "puntuacion": 3, "comentario": "Hace su función, pero esperaba algo mejor", "fecha": "2025-05-16", "votos_utiles": 11, "fotos": ["resena_294_1.jpg"]}
+{"id_resena": 295, "id_producto": 10, "id_cliente": 85, "puntuacion": 2, "comentario": "Dejó de funcionar a las dos semanas", "fecha": "2025-06-26", "votos_utiles": 0}
+{"id_resena": 296, "id_producto": 20, "id_cliente": 25, "puntuacion": 4, "comentario": "Cumple lo que promete", "fecha": "2024-08-05", "votos_utiles": 22}
+{"id_resena": 297, "id_producto": 40, "id_cliente": 47, "puntuacion": 4, "comentario": "Muy buena relación calidad-precio", "fecha": "2025-06-05", "votos_utiles": 6}
+{"id_resena": 298, "id_producto": 36, "id_cliente": 84, "puntuacion": 5, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2024-01-28", "votos_utiles": 5}
+{"id_resena": 299, "id_producto": 25, "id_cliente": 5, "puntuacion": 5, "comentario": "Lo volvería a comprar", "fecha": "2025-06-14", "votos_utiles": 19, "fotos": ["resena_299_1.jpg", "resena_299_2.jpg"]}
+{"id_resena": 300, "id_producto": 32, "id_cliente": 71, "puntuacion": 3, "comentario": "Correcto, sin más", "fecha": "2025-12-10", "votos_utiles": 0}
+{"id_resena": 301, "id_producto": 32, "id_cliente": 82, "puntuacion": 0, "comentario": "Lo volvería a comprar", "fecha": "2024-04-18", "votos_utiles": 15, "fotos": ["resena_301_1.jpg", "resena_301_2.jpg", "resena_301_3.jpg"]}
+{"id_resena": 302, "id_producto": 16, "id_cliente": 20, "puntuacion": 4, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2025-07-23", "votos_utiles": 14}
+{"id_resena": 303, "id_producto": 10, "id_cliente": 69, "puntuacion": 4, "comentario": "Llegó antes de lo previsto", "fecha": "2024-05-14", "votos_utiles": 0}
+{"id_resena": 304, "id_producto": 9, "id_cliente": 94, "puntuacion": 3, "comentario": "Hace su función, pero esperaba algo mejor", "fecha": "2025-03-19", "votos_utiles": 22}
+{"id_resena": 305, "id_producto": 20, "id_cliente": 83, "puntuacion": 5, "comentario": "Lo volvería a comprar", "fecha": "2024-02-12", "votos_utiles": 0}
+{"id_resena": 306, "id_producto": 14, "id_cliente": 91, "puntuacion": 4, "comentario": "Llegó antes de lo previsto", "fecha": "2024-03-23", "votos_utiles": 1}
+{"id_resena": 307, "id_producto": 38, "id_cliente": 57, "puntuacion": 3, "comentario": "Hace su función, pero esperaba algo mejor", "fecha": "2025-01-22", "votos_utiles": 0}
+{"id_resena": 308, "id_producto": 3, "id_cliente": 30, "puntuacion": 4, "comentario": "Muy buena relación calidad-precio", "fecha": "2024-02-21", "votos_utiles": 26}
+{"id_resena": 309, "id_producto": 12, "id_cliente": 86, "puntuacion": 3, "comentario": "Bien, aunque el embalaje venía dañado", "fecha": "2024-09-21", "votos_utiles": 22}
+{"id_resena": 310, "id_producto": 15, "id_cliente": 58, "puntuacion": 4, "comentario": "Cumple lo que promete", "fecha": "2025-05-02", "votos_utiles": 0}
+{"id_resena": 311, "id_producto": 9, "id_cliente": 76, "puntuacion": 4, "comentario": "Cumple lo que promete", "fecha": "2025-05-08", "votos_utiles": 0}
+{"id_resena": 312, "id_producto": 2, "id_cliente": 79, "puntuacion": 0, "comentario": "Cumple lo que promete", "fecha": "2025-05-15", "votos_utiles": 5}
+{"id_resena": 313, "id_producto": 29, "id_cliente": 58, "puntuacion": 5, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2025-07-21", "votos_utiles": 8}
+{"id_resena": 314, "id_producto": 10, "id_cliente": 26, "puntuacion": 5, "comentario": "Muy buena relación calidad-precio", "fecha": "2024-05-31", "votos_utiles": 20}
+{"id_resena": 315, "id_producto": 34, "id_cliente": 98, "puntuacion": 3, "comentario": "Correcto, sin más", "fecha": "2025-03-29", "votos_utiles": 4, "fotos": ["resena_315_1.jpg"]}
+{"id_resena": 316, "id_producto": 31, "id_cliente": 80, "puntuacion": 4, "comentario": "Lo volvería a comprar", "fecha": "2025-12-22", "votos_utiles": 27, "fotos": ["resena_316_1.jpg"]}
+{"id_resena": 317, "id_producto": 14, "id_cliente": 68, "puntuacion": 4, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2024-10-25", "votos_utiles": 3, "fotos": ["resena_317_1.jpg"]}
+{"id_resena": 318, "id_producto": 7, "id_cliente": 73, "puntuacion": 4, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2024-11-17", "votos_utiles": 0}
+{"id_resena": 319, "id_producto": 30, "id_cliente": 67, "puntuacion": 2, "comentario": "Tuve que devolverlo", "fecha": "2024-02-23", "votos_utiles": 21, "fotos": ["resena_319_1.jpg", "resena_319_2.jpg", "resena_319_3.jpg"]}
+{"id_resena": 320, "id_producto": 17, "id_cliente": 3, "puntuacion": 4, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2025-04-12", "votos_utiles": 11}
+{"id_resena": 321, "id_producto": 41, "id_cliente": 80, "puntuacion": 2, "comentario": "No se parece a la foto", "fecha": "2025-08-03", "votos_utiles": 11, "compra_verificada": false}
+{"id_resena": 322, "id_producto": 22, "id_cliente": 70, "puntuacion": 5, "comentario": "Muy buena relación calidad-precio", "fecha": "2025-11-02", "votos_utiles": 0}
+{"id_resena": 323, "id_producto": 22, "id_cliente": 49, "puntuacion": 3, "comentario": "Bien, aunque el embalaje venía dañado", "fecha": "2025-09-13", "votos_utiles": 0, "compra_verificada": false}
+{"id_resena": 324, "id_producto": 30, "id_cliente": 47, "puntuacion": 5, "comentario": "Llegó antes de lo previsto", "fecha": "2025-10-24", "votos_utiles": 29}
+{"id_resena": 325, "id_producto": 31, "id_cliente": 78, "puntuacion": 2, "comentario": "No se parece a la foto", "fecha": "2024-01-21", "votos_utiles": 13}
+{"id_resena": 326, "id_producto": 19, "id_cliente": 21, "puntuacion": 3, "comentario": "Hace su función, pero esperaba algo mejor", "fecha": "2025-01-10", "votos_utiles": 11}
+{"id_resena": 327, "id_producto": 35, "id_cliente": 55, "puntuacion": 1, "comentario": "No se parece a la foto", "fecha": "2024-07-18", "votos_utiles": 29}
+{"id_resena": 328, "id_producto": 28, "id_cliente": 3, "puntuacion": 1, "comentario": "Tuve que devolverlo", "fecha": "2024-06-14", "votos_utiles": 10}
+{"id_resena": 329, "id_producto": 41, "id_cliente": 61, "puntuacion": 3, "comentario": "Bien, aunque el embalaje venía dañado", "fecha": "2024-05-20", "votos_utiles": 27, "compra_verificada": false}
+{"id_resena": 330, "id_producto": 31, "id_cliente": 34, "puntuacion": 4, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2025-09-28", "votos_utiles": 2}
+{"id_resena": 331, "id_producto": 13, "id_cliente": 8, "puntuacion": 5, "comentario": "Cumple lo que promete", "fecha": "2025-10-22", "votos_utiles": 0}
+{"id_resena": 332, "id_producto": 30, "id_cliente": 45, "puntuacion": 3, "comentario": "Hace su función, pero esperaba algo mejor", "fecha": "2025-08-29", "votos_utiles": 0}
+{"id_resena": 333, "id_producto": 25, "id_cliente": 48, "puntuacion": 5, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2025-09-27", "votos_utiles": 5}
+{"id_resena": 334, "id_producto": 35, "id_cliente": 11, "puntuacion": 1, "comentario": "Muy caro para lo que ofrece", "fecha": "2024-06-11", "votos_utiles": 0}
+{"id_resena": 335, "id_producto": 26, "id_cliente": 82, "puntuacion": 3, "comentario": "Las instrucciones son poco claras", "fecha": "2025-11-15", "votos_utiles": 11}
+{"id_resena": 336, "id_producto": 33, "id_cliente": 4, "puntuacion": 4, "comentario": "Cumple lo que promete", "fecha": "2024-11-15", "votos_utiles": 0}
+{"id_resena": 337, "id_producto": 2, "id_cliente": 96, "puntuacion": 5, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2024-01-12", "votos_utiles": 26}
+{"id_resena": 338, "id_producto": 15, "id_cliente": 54, "puntuacion": 1, "comentario": "Dejó de funcionar a las dos semanas", "fecha": "2025-06-16", "votos_utiles": 0, "compra_verificada": false}
+{"id_resena": 339, "id_producto": 7, "id_cliente": 70, "puntuacion": 4, "comentario": "Lo volvería a comprar", "fecha": "2024-10-27", "votos_utiles": 7, "fotos": ["resena_339_1.jpg", "resena_339_2.jpg"]}
+{"id_resena": 340, "id_producto": 29, "id_cliente": 74, "puntuacion": 5, "comentario": "Llegó antes de lo previsto", "fecha": "2025-05-26", "votos_utiles": 3, "compra_verificada": false}
+{"id_resena": 341, "id_producto": 18, "id_cliente": 56, "puntuacion": 2, "comentario": "No se parece a la foto", "fecha": "2025-12-07", "votos_utiles": 24}
+{"id_resena": 342, "id_producto": 6, "id_cliente": 17, "puntuacion": 3, "comentario": "Correcto, sin más", "fecha": "2025-06-13", "votos_utiles": 0}
+{"id_resena": 343, "id_producto": 29, "id_cliente": 97, "puntuacion": 4, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2024-12-19", "votos_utiles": 0, "fotos": ["resena_343_1.jpg", "resena_343_2.jpg"]}
+{"id_resena": 344, "id_producto": 2, "id_cliente": 57, "puntuacion": 1, "comentario": "Muy caro para lo que ofrece", "fecha": "2025-04-19", "votos_utiles": 0}
+{"id_resena": 345, "id_producto": 32, "id_cliente": 16, "puntuacion": 1, "comentario": "Muy caro para lo que ofrece", "fecha": "2025-10-24", "votos_utiles": 25, "fotos": ["resena_345_1.jpg", "resena_345_2.jpg"]}
+{"id_resena": 346, "id_producto": 15, "id_cliente": 37, "puntuacion": 5, "comentario": "Cumple lo que promete", "fecha": "2024-03-18", "votos_utiles": 28}
+{"id_resena": 347, "id_producto": 20, "id_cliente": 66, "puntuacion": 5, "comentario": "Cumple lo que promete", "fecha": "2025-01-20", "votos_utiles": 24, "fotos": ["resena_347_1.jpg", "resena_347_2.jpg", "resena_347_3.jpg"]}
+{"id_resena": 348, "id_producto": 31, "id_cliente": 82, "puntuacion": 0, "comentario": "Hace su función, pero esperaba algo mejor", "fecha": "2025-01-12", "votos_utiles": 1}
+{"id_resena": 349, "id_producto": 5, "id_cliente": 80, "puntuacion": 4, "comentario": "Lo volvería a comprar", "fecha": "2025-01-19", "votos_utiles": 0}
+{"id_resena": 350, "id_producto": 4, "id_cliente": 11, "puntuacion": 5, "comentario": "Cumple lo que promete", "fecha": "2024-10-26", "votos_utiles": 0}
+{"id_resena": 351, "id_producto": 27, "id_cliente": 3, "puntuacion": 4, "comentario": "Lo volvería a comprar", "fecha": "2025-02-05", "votos_utiles": 1}
+{"id_resena": 352, "id_producto": 8, "id_cliente": 96, "puntuacion": 5, "comentario": "Cumple lo que promete", "fecha": "2025-03-11", "votos_utiles": 29}
+{"id_resena": 353, "id_producto": 4, "id_cliente": 37, "puntuacion": 5, "comentario": "Muy buena relación calidad-precio", "fecha": "2025-03-06", "votos_utiles": 14}
+{"id_resena": 354, "id_producto": 17, "id_cliente": 38, "puntuacion": 3, "comentario": "Hace su función, pero esperaba algo mejor", "fecha": "2025-11-22", "votos_utiles": 3}
+{"id_resena": 355, "id_producto": 9, "id_cliente": 1, "puntuacion": 4, "comentario": "Muy buena relación calidad-precio", "fecha": "2024-07-02", "votos_utiles": 23}
+{"id_resena": 356, "id_producto": 8, "id_cliente": 83, "puntuacion": 4, "comentario": "Llegó antes de lo previsto", "fecha": "2025-06-15", "votos_utiles": 0}
+{"id_resena": 357, "id_producto": 4, "id_cliente": 62, "puntuacion": 5, "comentario": "Llegó antes de lo previsto", "fecha": "2024-08-30", "votos_utiles": 3}
+{"id_resena": 358, "id_producto": 1, "id_cliente": 13, "puntuacion": 4, "comentario": "Cumple lo que promete", "fecha": "2024-10-25", "votos_utiles": 19}
+{"id_resena": 359, "id_producto": 8, "id_cliente": 76, "puntuacion": 5, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2024-09-03", "votos_utiles": 21}
+{"id_resena": 360, "id_producto": 29, "id_cliente": 23, "puntuacion": 4, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2025-12-31", "votos_utiles": 15}
+{"id_resena": 361, "id_producto": 5, "id_cliente": 39, "puntuacion": 3, "comentario": "Hace su función, pero esperaba algo mejor", "fecha": "2025-01-31", "votos_utiles": 0}
+{"id_resena": 362, "id_producto": 20, "id_cliente": 10, "puntuacion": 5, "comentario": "Lo volvería a comprar", "fecha": "2024-04-19", "votos_utiles": 2, "fotos": ["resena_362_1.jpg"]}
+{"id_resena": 363, "id_producto": 33, "id_cliente": 38, "puntuacion": 5, "comentario": "Cumple lo que promete", "fecha": "2024-01-14", "votos_utiles": 21}
+{"id_resena": 364, "id_producto": 29, "id_cliente": 38, "puntuacion": 2, "comentario": "Tuve que devolverlo", "fecha": "2025-10-22", "votos_utiles": 3}
+{"id_resena": 365, "id_producto": 1, "id_cliente": 95, "puntuacion": 5, "comentario": "Llegó antes de lo previsto", "fecha": "2025-04-14", "votos_utiles": 4}
+{"id_resena": 366, "id_producto": 2, "id_cliente": 87, "puntuacion": 5, "comentario": "Cumple lo que promete", "fecha": "2024-09-06", "votos_utiles": 0}
+{"id_resena": 367, "id_producto": 4, "id_cliente": 6, "puntuacion": 5, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2024-10-29", "votos_utiles": 25, "fotos": ["resena_367_1.jpg"]}
+{"id_resena": 368, "id_producto": 18, "id_cliente": 70, "puntuacion": 2, "comentario": "Dejó de funcionar a las dos semanas", "fecha": "2025-12-11", "votos_utiles": 1}
+{"id_resena": 369, "id_producto": 21, "id_cliente": 27, "puntuacion": 4, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2025-04-28", "votos_utiles": 0}
+{"id_resena": 370, "id_producto": 13, "id_cliente": 11, "puntuacion": 5, "comentario": "Muy buena relación calidad-precio", "fecha": "2025-07-01", "votos_utiles": 0}
+{"id_resena": 371, "id_producto": 33, "id_cliente": 76, "puntuacion": 4, "comentario": "Cumple lo que promete", "fecha": "2025-11-03", "votos_utiles": 0, "compra_verificada": false}
+{"id_resena": 372, "id_producto": 25, "id_cliente": 66, "puntuacion": 4, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2024-05-21", "votos_utiles": 7}
+{"id_resena": 373, "id_producto": 35, "id_cliente": 87, "puntuacion": 5, "comentario": "Muy buena relación calidad-precio", "fecha": "2025-05-27", "votos_utiles": 17}
+{"id_resena": 374, "id_producto": 10, "id_cliente": 35, "puntuacion": 4, "comentario": "Cumple lo que promete", "fecha": "2025-11-26", "votos_utiles": 11}
+{"id_resena": 375, "id_producto": 26, "id_cliente": 61, "puntuacion": 5, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2025-09-05", "votos_utiles": 14}
+{"id_resena": 376, "id_producto": 23, "id_cliente": 7, "puntuacion": 3, "comentario": "Hace su función, pero esperaba algo mejor", "fecha": "2024-11-01", "votos_utiles": 0}
+{"id_resena": 377, "id_producto": 38, "id_cliente": 45, "puntuacion": 3, "comentario": "Hace su función, pero esperaba algo mejor", "fecha": "2024-08-07", "votos_utiles": 0}
+{"id_resena": 378, "id_producto": 32, "id_cliente": 57, "puntuacion": 5, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2025-04-27", "votos_utiles": 29}
+{"id_resena": 379, "id_producto": 28, "id_cliente": 22, "puntuacion": 4, "comentario": "Llegó antes de lo previsto", "fecha": "2024-01-30", "votos_utiles": 13, "fotos": ["resena_379_1.jpg"]}
+{"id_resena": 380, "id_producto": 13, "id_cliente": 49, "puntuacion": 2, "comentario": "No se parece a la foto", "fecha": "2025-04-18", "votos_utiles": 0}
+{"id_resena": 381, "id_producto": 22, "id_cliente": 23, "puntuacion": 5, "comentario": "Muy buena relación calidad-precio", "fecha": "2024-10-19", "votos_utiles": 0}
+{"id_resena": 382, "id_producto": 11, "id_cliente": 99, "puntuacion": 5, "comentario": "Cumple lo que promete", "fecha": "2024-12-27", "votos_utiles": 0, "fotos": ["resena_382_1.jpg", "resena_382_2.jpg", "resena_382_3.jpg"], "compra_verificada": false}
+{"id_resena": 383, "id_producto": 41, "id_cliente": 16, "puntuacion": 4, "comentario": "Muy buena relación calidad-precio", "fecha": "2024-06-07", "votos_utiles": 28, "compra_verificada": false}
+{"id_resena": 384, "id_producto": 41, "id_cliente": 35, "puntuacion": 5, "comentario": "Cumple lo que promete", "fecha": "2025-04-16", "votos_utiles": 16, "fotos": ["resena_384_1.jpg"]}
+{"id_resena": 385, "id_producto": 4, "id_cliente": 3, "puntuacion": 4, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2024-01-19", "votos_utiles": 27}
+{"id_resena": 386, "id_producto": 11, "id_cliente": 8, "puntuacion": 4, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2025-06-08", "votos_utiles": 0}
+{"id_resena": 387, "id_producto": 11, "id_cliente": 44, "puntuacion": 5, "comentario": "Lo volvería a comprar", "fecha": "2024-02-21", "votos_utiles": 1}
+{"id_resena": 388, "id_producto": 15, "id_cliente": 47, "puntuacion": 3, "comentario": "Correcto, sin más", "fecha": "2024-05-24", "votos_utiles": 5}
+{"id_resena": 389, "id_producto": 7, "id_cliente": 51, "puntuacion": 4, "comentario": "Cumple lo que promete", "fecha": "2024-10-16", "votos_utiles": 21}
+{"id_resena": 390, "id_producto": 9, "id_cliente": 87, "puntuacion": 5, "comentario": "Lo volvería a comprar", "fecha": "2024-10-14", "votos_utiles": 22, "fotos": ["resena_390_1.jpg", "resena_390_2.jpg", "resena_390_3.jpg"]}
+{"id_resena": 391, "id_producto": 22, "id_cliente": 68, "puntuacion": 5, "comentario": "Muy buena relación calidad-precio", "fecha": "2025-12-27", "votos_utiles": 14, "fotos": ["resena_391_1.jpg"]}
+{"id_resena": 392, "id_producto": 27, "id_cliente": 99, "puntuacion": 4, "comentario": "Muy buena relación calidad-precio", "fecha": "2025-07-10", "votos_utiles": 10}
+{"id_resena": 393, "id_producto": 29, "id_cliente": 44, "puntuacion": 5, "comentario": "Lo volvería a comprar", "fecha": "2024-02-27", "votos_utiles": 11, "fotos": ["resena_393_1.jpg", "resena_393_2.jpg", "resena_393_3.jpg"]}
+{"id_resena": 394, "id_producto": 27, "id_cliente": 56, "puntuacion": 2, "comentario": "Tuve que devolverlo", "fecha": "2024-09-11", "votos_utiles": 27, "fotos": ["resena_394_1.jpg", "resena_394_2.jpg", "resena_394_3.jpg"]}
+{"id_resena": 395, "id_producto": 25, "id_cliente": 2, "puntuacion": 5, "comentario": "Llegó antes de lo previsto", "fecha": "2024-09-29", "votos_utiles": 2}
+{"id_resena": 396, "id_producto": 15, "id_cliente": 46, "puntuacion": 5, "comentario": "Cumple lo que promete", "fecha": "2025-06-07", "votos_utiles": 1}
+{"id_resena": 397, "id_producto": 29, "id_cliente": 5, "puntuacion": 4, "comentario": "Muy buena relación calidad-precio", "fecha": "2025-09-06", "votos_utiles": 26}
+{"id_resena": 398, "id_producto": 5, "id_cliente": 98, "puntuacion": 5, "comentario": "Lo volvería a comprar", "fecha": "2024-08-03", "votos_utiles": 9, "fotos": ["resena_398_1.jpg", "resena_398_2.jpg"]}
+{"id_resena": 399, "id_producto": 7, "id_cliente": 80, "puntuacion": 5, "comentario": "Cumple lo que promete", "fecha": "2025-10-04", "votos_utiles": 3}
+{"id_resena": 400, "id_producto": 31, "id_cliente": 6, "puntuacion": 4, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2024-04-26", "votos_utiles": 11}
+{"id_resena": 401, "id_producto": 23, "id_cliente": 72, "puntuacion": 4, "comentario": "Llegó antes de lo previsto", "fecha": "2024-02-20", "votos_utiles": 21}
+{"id_resena": 402, "id_producto": 18, "id_cliente": 25, "puntuacion": 5, "comentario": "Muy buena relación calidad-precio", "fecha": "2024-03-13", "votos_utiles": 4}
+{"id_resena": 403, "id_producto": 32, "id_cliente": 63, "puntuacion": 5, "comentario": "Llegó antes de lo previsto", "fecha": "2024-01-24", "votos_utiles": 16}
+{"id_resena": 404, "id_producto": 39, "id_cliente": 37, "puntuacion": 4, "comentario": "Cumple lo que promete", "fecha": "2025-10-29", "votos_utiles": 0, "compra_verificada": false}
+{"id_resena": 405, "id_producto": 3, "id_cliente": 89, "puntuacion": 5, "comentario": "Llegó antes de lo previsto", "fecha": "2025-04-22", "votos_utiles": 29}
+{"id_resena": 406, "id_producto": 11, "id_cliente": 80, "puntuacion": 4, "comentario": "Llegó antes de lo previsto", "fecha": "2024-06-19", "votos_utiles": 13}
+{"id_resena": 407, "id_producto": 6, "id_cliente": 19, "puntuacion": 4, "comentario": "Muy buena relación calidad-precio", "fecha": "2025-02-04", "votos_utiles": 0}
+{"id_resena": 408, "id_producto": 31, "id_cliente": 83, "puntuacion": 5, "comentario": "Cumple lo que promete", "fecha": "2025-05-03", "votos_utiles": 1}
+{"id_resena": 409, "id_producto": 14, "id_cliente": 48, "puntuacion": 4, "comentario": "Muy buena relación calidad-precio", "fecha": "2025-07-16", "votos_utiles": 5}
+{"id_resena": 410, "id_producto": 28, "id_cliente": 70, "puntuacion": 5, "comentario": "Lo volvería a comprar", "fecha": "2025-07-07", "votos_utiles": 17}
+{"id_resena": 411, "id_producto": 6, "id_cliente": 31, "puntuacion": 4, "comentario": "Llegó antes de lo previsto", "fecha": "2025-10-24", "votos_utiles": 11, "fotos": ["resena_411_1.jpg", "resena_411_2.jpg"]}
+{"id_resena": 412, "id_producto": 5, "id_cliente": 43, "puntuacion": 1, "comentario": "Dejó de funcionar a las dos semanas", "fecha": "2024-09-18", "votos_utiles": 25}
+{"id_resena": 413, "id_producto": 31, "id_cliente": 25, "puntuacion": 5, "comentario": "Muy buena relación calidad-precio", "fecha": "2024-06-03", "votos_utiles": 2}
+{"id_resena": 414, "id_producto": 2, "id_cliente": 58, "puntuacion": 4, "comentario": "Cumple lo que promete", "fecha": "2024-06-24", "votos_utiles": 9}
+{"id_resena": 415, "id_producto": 30, "id_cliente": 72, "puntuacion": 5, "comentario": "Muy buena relación calidad-precio", "fecha": "2024-06-16", "votos_utiles": 5, "fotos": ["resena_415_1.jpg", "resena_415_2.jpg"], "compra_verificada": false}
+{"id_resena": 416, "id_producto": 21, "id_cliente": 57, "puntuacion": 4, "comentario": "Muy buena relación calidad-precio", "fecha": "2024-08-20", "votos_utiles": 0}
+{"id_resena": 417, "id_producto": 38, "id_cliente": 78, "puntuacion": 5, "comentario": "Llegó antes de lo previsto", "fecha": "2025-07-02", "votos_utiles": 26}
+{"id_resena": 418, "id_producto": 29, "id_cliente": 14, "puntuacion": 0, "comentario": "Las instrucciones son poco claras", "fecha": "2024-08-20", "votos_utiles": 16}
+{"id_resena": 419, "id_producto": 17, "id_cliente": 46, "puntuacion": 4, "comentario": "Lo volvería a comprar", "fecha": "2025-03-29", "votos_utiles": 18, "fotos": ["resena_419_1.jpg", "resena_419_2.jpg"]}
+{"id_resena": 420, "id_cliente": 58, "puntuacion": 1, "comentario": "Tuve que devolverlo", "fecha": "2024-04-26", "votos_utiles": 0}
+{"id_resena": 37, "id_producto": 34, "id_cliente": 21, "puntuacion": 4, "comentario": "Funciona perfectamente desde el primer día", "fecha": "2024-03-15", "votos_utiles": 0}
+{"id_resena": 74, "id_producto": 6, "id_cliente": 28, "puntuacion": 5, "comentario": "Lo volvería a comprar", "fecha": "2024-12-16", "votos_utiles": 26, "fotos": ["resena_74_1.jpg", "resena_74_2.jpg"]}
+{"id_resena": 160, "id_producto": 8, "id_cliente": 75, "puntuacion": 4, "comentario": "Muy buena relación calidad-precio", "fecha": "2025-07-16", "votos_utiles": 25}
+{"id_resena": 296, "id_producto": 20, "id_cliente": 25, "puntuacion": 4, "comentario": "Cumple lo que promete", "fecha": "2024-08-05", "votos_utiles": 22}
+{"id_resena": 65, "id_producto": 40, "id_cliente": 23, "puntuacion": 3, "comentario": "Las instrucciones son poco claras", "fecha": "2025-02-13", "votos_utiles": 13}
