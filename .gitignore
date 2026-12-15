@@ -86,6 +86,10 @@ desktop.ini
 !UD3/**/datos/*.json
 !UD3/**/datos/*.parquet
 
+# Excepciones UD4: bases de datos NoSQL
+
+!UD4/**/datos/*.db
+
 # -------------------------------------------------------
 # Trabajo personal del alumnado (no se sube a GitHub)
 # -------------------------------------------------------
